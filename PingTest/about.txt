@@ -1,0 +1,6 @@
+
+This program will find the best dns server, from Google, Cloudflare, Quad9 and AdGuard.
+1)need to make sure you have psping.exe installed in the same file directory
+2) enter how many pings you would like
+3) can add ip addresses in the DNS list. (fix name index)
+        

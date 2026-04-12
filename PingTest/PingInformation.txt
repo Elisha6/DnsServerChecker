@@ -1,0 +1,77 @@
+
+
+--- dns.google ---
+
+PsPing v2.12 - PsPing - ping, latency, bandwidth measurement utility
+Copyright (C) 2012-2023 Mark Russinovich
+Sysinternals - www.sysinternals.com
+
+Pinging 8.8.8.8 with 32 bytes of data:
+6 iterations (warmup 1) ping test: 
+Reply from 8.8.8.8: 18.98ms
+Reply from 8.8.8.8: 19.43ms
+Reply from 8.8.8.8: 20.08ms
+Reply from 8.8.8.8: 19.93ms
+Reply from 8.8.8.8: 21.20ms
+Reply from 8.8.8.8: 19.02ms
+
+Ping statistics for 8.8.8.8:
+  Sent = 5, Received = 5, Lost = 0 (0% loss),
+  Minimum = 19.02ms, Maximum = 21.20ms, Average = 19.93ms
+
+--- one.one.one.one ---
+
+PsPing v2.12 - PsPing - ping, latency, bandwidth measurement utility
+Copyright (C) 2012-2023 Mark Russinovich
+Sysinternals - www.sysinternals.com
+
+Pinging 1.1.1.1 with 32 bytes of data:
+6 iterations (warmup 1) ping test: 
+Reply from 1.1.1.1: 16.97ms
+Reply from 1.1.1.1: 19.47ms
+Reply from 1.1.1.1: 20.30ms
+Reply from 1.1.1.1: 20.01ms
+Reply from 1.1.1.1: 20.16ms
+Reply from 1.1.1.1: 19.71ms
+
+Ping statistics for 1.1.1.1:
+  Sent = 5, Received = 5, Lost = 0 (0% loss),
+  Minimum = 19.47ms, Maximum = 20.30ms, Average = 19.93ms
+
+--- dns9.quad9.net ---
+
+PsPing v2.12 - PsPing - ping, latency, bandwidth measurement utility
+Copyright (C) 2012-2023 Mark Russinovich
+Sysinternals - www.sysinternals.com
+
+Pinging 9.9.9.9 with 32 bytes of data:
+6 iterations (warmup 1) ping test: 
+Reply from 9.9.9.9: 17.12ms
+Reply from 9.9.9.9: 19.94ms
+Reply from 9.9.9.9: 19.94ms
+Reply from 9.9.9.9: 29.90ms
+Reply from 9.9.9.9: 19.98ms
+Reply from 9.9.9.9: 20.27ms
+
+Ping statistics for 9.9.9.9:
+  Sent = 5, Received = 5, Lost = 0 (0% loss),
+  Minimum = 19.94ms, Maximum = 29.90ms, Average = 22.00ms
+
+--- dns.adguard-dns.com ---
+
+PsPing v2.12 - PsPing - ping, latency, bandwidth measurement utility
+Copyright (C) 2012-2023 Mark Russinovich
+Sysinternals - www.sysinternals.com
+
+Pinging 94.140.14.14 with 32 bytes of data:
+6 iterations (warmup 1) ping test: 
+Reply from 94.140.14.14: 37.80ms
+Reply from 94.140.14.14: 29.54ms
+Reply from 94.140.14.14: 28.42ms
+Reply from 94.140.14.14: 32.30ms
+Reply from 94.140.14.14: 28.00ms
+Reply from 94.140.14.14: 28.71ms
+
+Ping statistics for 94.140.14.14:
+  Sent = 5, Received = 5, Lost = 0 (0% loss),
+  Minimum = 28.00ms, Maximum = 32.30ms, Average = 29.39ms
